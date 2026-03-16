@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sukham Village – Ayurveda Medical Wellness Destination</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #080808;
+    --black2: #0f0f0f;
+    --black3: #141414;
+    --black4: #1a1a1a;
+    --black5: #222;
+    --gold: #C9A84C;
+    --gold2: #E8C97A;
+    --gold-dim: #8a6e30;
+    --cream: #F5F0E8;
+    --cream2: #EDE6D3;
+    --text: #d4cfc6;
+    --text-dim: #8a8070;
+    --red: #8B2020;
+    --green: #2d5a3d;
+    --border: rgba(201,168,76,0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 3px; }
+  ::-webkit-scrollbar-track { background: var(--black); }
+  ::-webkit-scrollbar-thumb { background: var(--gold-dim); }
+
+  /* TOP TICKER */
+  .ticker {
+    background: var(--gold);
+    color: var(--black);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .ticker-inner {
+    display: inline-block;
+    animation: ticker 30s linear infinite;
+  }
+  .ticker-inner span { margin: 0 60px; }
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background: rgba(8,8,8,0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+  .nav-logo span { font-style: italic; font-weight: 300; color: var(--cream); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--black);
+    padding: 10px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+  .nav-cta:hover { background: var(--gold2); transform: translateY(-1px); }
+
+  /* SECTION BASE */
+  section { padding: 100px 5%; }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    padding: 140px 5% 80px;
+    overflow: hidden;
+    background: var(--black);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: 
+      radial-gradient(ellipse 60% 40% at 80% 50%, rgba(201,168,76,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 10% 80%, rgba(139,32,32,0.04) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    display: block;
+  }
+  .hero-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 96px);
+    font-weight: 600;
+    line-height: 1.0;
+    color: var(--cream);
+    max-width: 800px;
+    margin-bottom: 12px;
+  }
+  .hero-headline em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: clamp(16px, 2vw, 20px);
+    color: var(--text-dim);
+    max-width: 560px;
+    margin: 24px 0 48px;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+  .hero-shloka {
+    background: rgba(201,168,76,0.06);
+    border-left: 2px solid var(--gold);
+    padding: 20px 28px;
+    max-width: 560px;
+    margin-bottom: 48px;
+  }
+  .shloka-text {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 15px;
+    color: var(--gold2);
+    margin-bottom: 8px;
+    line-height: 1.8;
+  }
+  .shloka-translation {
+    font-size: 13px;
+    color: var(--text-dim);
+    font-style: italic;
+  }
+  .shloka-ref {
+    font-size: 11px;
+    color: var(--gold-dim);
+    margin-top: 6px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--black);
+    padding: 18px 40px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary::after {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.1);
+    transition: left 0.3s;
+  }
+  .btn-primary:hover::after { left: 0; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.3); }
+  .btn-secondary {
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+    transition: all 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-stats {
+    display: flex;
+    gap: 48px;
+    margin-top: 64px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+  .stat-item { }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* ===== PAIN SECTION ===== */
+  .pain-section {
+    background: var(--black2);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 16px;
+  }
+  .section-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 600;
+    color: var(--cream);
+    line-height: 1.1;
+    max-width: 700px;
+    margin-bottom: 32px;
+  }
+  .section-headline em { font-style: italic; color: var(--gold); }
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    margin-top: 60px;
+    border: 1px solid var(--border);
+  }
+  .pain-card {
+    background: var(--black2);
+    padding: 40px 32px;
+    transition: background 0.3s;
+  }
+  .pain-card:hover { background: var(--black3); }
+  .pain-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .pain-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--cream);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .pain-desc {
+    font-size: 14px;
+    color: var(--text-dim);
+    line-height: 1.7;
+  }
+
+  /* ===== STORY / DOCTOR SECTION ===== */
+  .doctor-section {
+    background: var(--black);
+  }
+  .doctor-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .doctor-content { }
+  .doctor-img-wrap {
+    position: relative;
+  }
+  .doctor-img-placeholder {
+    background: var(--black3);
+    border: 1px solid var(--border);
+    aspect-ratio: 3/4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .doctor-img-placeholder::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+  .doctor-placeholder-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: var(--gold-dim);
+    text-align: center;
+    padding: 20px;
+  }
+  .doctor-badge {
+    position: absolute;
+    bottom: -1px; right: -1px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 14px 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .quote-block {
+    background: var(--black3);
+    border-left: 3px solid var(--gold);
+    padding: 28px 32px;
+    margin: 32px 0;
+    position: relative;
+  }
+  .quote-block::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    color: var(--gold-dim);
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    line-height: 1;
+    opacity: 0.4;
+  }
+  .quote-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+  }
+  .quote-attr {
+    font-size: 12px;
+    color: var(--gold-dim);
+    margin-top: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .credential-list {
+    list-style: none;
+    margin-top: 24px;
+  }
+  .credential-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .credential-list li::before {
+    content: '◆';
+    color: var(--gold);
+    font-size: 8px;
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+
+  /* ===== VALUE STACK / OFFER ===== */
+  .offer-section {
+    background: var(--black2);
+    border-top: 1px solid var(--border);
+  }
+  .offer-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 80px;
+  }
+  .offer-badge {
+    display: inline-block;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 8px 20px;
+    margin-bottom: 20px;
+  }
+  .value-stack {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-bottom: 80px;
+  }
+  .value-item {
+    background: var(--black2);
+    padding: 40px;
+    position: relative;
+    transition: background 0.3s;
+  }
+  .value-item:hover { background: var(--black3); }
+  .value-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 300;
+    color: rgba(201,168,76,0.1);
+    position: absolute;
+    top: 20px; right: 24px;
+    line-height: 1;
+  }
+  .value-tag {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .value-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+  .value-desc {
+    font-size: 14px;
+    color: var(--text-dim);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+  .value-shloka {
+    background: rgba(201,168,76,0.05);
+    border-left: 2px solid rgba(201,168,76,0.3);
+    padding: 12px 16px;
+    margin-top: 16px;
+  }
+  .vs-devanagari {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 13px;
+    color: var(--gold2);
+    line-height: 1.8;
+    margin-bottom: 4px;
+  }
+  .vs-translation {
+    font-size: 12px;
+    color: var(--text-dim);
+    font-style: italic;
+    line-height: 1.5;
+  }
+  .vs-ref {
+    font-size: 10px;
+    color: var(--gold-dim);
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+
+  /* GRAND SLAM OFFER BOX */
+  .grand-slam {
+    background: var(--black3);
+    border: 1px solid var(--border);
+    padding: 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .grand-slam::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .grand-slam::after {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(201,168,76,0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .gs-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .gs-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 32px;
+  }
+  .gs-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--border);
+    margin-bottom: 40px;
+  }
+  .gs-item {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .gs-item:nth-child(even) { border-right: none; }
+  .gs-check {
+    color: var(--gold);
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .gs-item-title {
+    font-size: 14px;
+    color: var(--cream);
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  .gs-item-sub {
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+
+  /* ===== PROGRAMS ===== */
+  .programs-section {
+    background: var(--black);
+  }
+  .programs-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 60px;
+    overflow-x: auto;
+  }
+  .tab-btn {
+    padding: 16px 28px;
+    background: transparent;
+    border: none;
+    color: var(--text-dim);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: all 0.2s;
+    white-space: nowrap;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .tab-btn.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+  }
+  .tab-btn:hover { color: var(--cream); }
+  .program-content { display: none; }
+  .program-content.active { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .prog-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+  .prog-subtitle {
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .prog-desc {
+    font-size: 15px;
+    color: var(--text);
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+  .prog-features {
+    list-style: none;
+  }
+  .prog-features li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text);
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .prog-features li::before {
+    content: '→';
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .prog-shloka-box {
+    background: var(--black3);
+    border: 1px solid var(--border);
+    padding: 32px;
+    position: relative;
+  }
+  .prog-shloka-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 100%;
+    background: var(--gold);
+  }
+  .acrs-badge {
+    display: inline-block;
+    background: rgba(139,32,32,0.2);
+    border: 1px solid rgba(139,32,32,0.4);
+    color: #e87070;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    margin-bottom: 20px;
+  }
+
+  /* ===== ENVIRONMENT ===== */
+  .env-section {
+    background: var(--black2);
+    border-top: 1px solid var(--border);
+  }
+  .env-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 60px;
+  }
+  .env-card {
+    background: var(--black2);
+    padding: 40px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .env-card:hover { background: var(--black3); }
+  .env-icon {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  .env-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--cream);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .env-sub { font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+
+  /* ===== ANCIENT TEXTS AUTHORITY ===== */
+  .texts-section {
+    background: var(--black3);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .texts-header { text-align: center; max-width: 600px; margin: 0 auto 60px; }
+  .shloka-carousel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 2px;
+    background: var(--border);
+    border: 1px solid var(--border);
+  }
+  .shloka-card {
+    background: var(--black3);
+    padding: 40px;
+    transition: background 0.3s;
+  }
+  .shloka-card:hover { background: var(--black4); }
+  .sc-source {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .sc-source::before {
+    content: '';
+    width: 20px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .sc-devanagari {
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 16px;
+    color: var(--gold2);
+    line-height: 2;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+  }
+  .sc-meaning {
+    font-size: 13px;
+    color: var(--text-dim);
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  .sc-application {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* ===== PROCESS / HOW IT WORKS ===== */
+  .process-section { background: var(--black); }
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border: 1px solid var(--border);
+    margin-top: 60px;
+  }
+  .step {
+    padding: 48px 32px;
+    border-right: 1px solid var(--border);
+    position: relative;
+    transition: background 0.3s;
+  }
+  .step:last-child { border-right: none; }
+  .step:hover { background: var(--black2); }
+  .step-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    font-weight: 300;
+    color: rgba(201,168,76,0.08);
+    position: absolute;
+    top: 12px; right: 16px;
+    line-height: 1;
+  }
+  .step-icon {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--cream);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .step-desc { font-size: 13px; color: var(--text-dim); line-height: 1.7; }
+  .step-tag {
+    display: inline-block;
+    background: rgba(201,168,76,0.08);
+    border: 1px solid rgba(201,168,76,0.15);
+    color: var(--gold-dim);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    margin-bottom: 16px;
+  }
+
+  /* ===== OBJECTION HANDLER ===== */
+  .objection-section {
+    background: var(--black2);
+    border-top: 1px solid var(--border);
+  }
+  .objection-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 0;
+    cursor: pointer;
+  }
+  .faq-q {
+    font-size: 16px;
+    color: var(--cream);
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .faq-q::after {
+    content: '+';
+    color: var(--gold);
+    font-size: 20px;
+    flex-shrink: 0;
+    transition: transform 0.2s;
+  }
+  .faq-item.open .faq-q::after { transform: rotate(45deg); }
+  .faq-a {
+    font-size: 14px;
+    color: var(--text-dim);
+    line-height: 1.7;
+    padding-top: 16px;
+    display: none;
+  }
+  .faq-item.open .faq-a { display: block; }
+  .guarantee-box {
+    background: var(--black3);
+    border: 1px solid var(--border);
+    padding: 48px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .guarantee-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+  .guarantee-icon { font-size: 48px; margin-bottom: 20px; }
+  .guarantee-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: var(--cream);
+    margin-bottom: 16px;
+  }
+  .guarantee-text { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
+
+  /* ===== FINAL CTA ===== */
+  .cta-section {
+    background: var(--black);
+    text-align: center;
+    padding: 120px 5%;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(201,168,76,0.05) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .cta-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 16px;
+  }
+  .cta-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 600;
+    color: var(--cream);
+    max-width: 800px;
+    margin: 0 auto 24px;
+    line-height: 1.05;
+  }
+  .cta-headline em { font-style: italic; color: var(--gold); }
+  .cta-sub {
+    font-size: 16px;
+    color: var(--text-dim);
+    max-width: 500px;
+    margin: 0 auto 48px;
+    line-height: 1.7;
+  }
+  .cta-phone {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 2px;
+    display: block;
+    margin: 32px 0 16px;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .cta-phone:hover { color: var(--gold2); }
+  .cta-note {
+    font-size: 12px;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .cta-urgency {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(139,32,32,0.2);
+    border: 1px solid rgba(139,32,32,0.3);
+    color: #e87070;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 8px 20px;
+    margin-top: 40px;
+    text-transform: uppercase;
+  }
+  .cta-urgency::before {
+    content: '●';
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--black2);
+    border-top: 1px solid var(--border);
+    padding: 60px 5% 32px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 48px;
+  }
+  .footer-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .footer-brand-sub {
+    font-size: 12px;
+    color: var(--text-dim);
+    line-height: 1.7;
+    max-width: 300px;
+  }
+  .footer-heading {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 20px;
+  }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+  .footer-disclaimer {
+    font-size: 11px;
+    color: var(--text-dim);
+    opacity: 0.5;
+    max-width: 600px;
+    line-height: 1.6;
+    margin-top: 24px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+  }
+
+  /* STICKY PHONE */
+  .sticky-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: var(--gold);
+    color: var(--black);
+    text-align: center;
+    padding: 14px;
+    z-index: 99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .sticky-bar a {
+    color: var(--black);
+    text-decoration: none;
+  }
+  .sticky-phone-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .doctor-layout,
+    .program-content.active,
+    .objection-layout { grid-template-columns: 1fr; gap: 40px; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .step { border-bottom: 1px solid var(--border); }
+    .gs-items { grid-template-columns: 1fr; }
+    .gs-item { border-right: none; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .env-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 24px; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 5%; }
+    .process-steps { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .grand-slam { padding: 32px; }
+    .programs-tabs { flex-wrap: nowrap; }
+  }
+
+  /* ANIMATIONS */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY TOP TICKER -->
+<div class="ticker" style="margin-top:0; position:fixed; top:0; width:100%; z-index:200;">
+  <div class="ticker-inner">
+    <span>Consultation Enquiry: 8476000015</span>
+    <span>◆</span>
+    <span>Dehradun, Uttarakhand — Noon River, Near Le Méridien Resort</span>
+    <span>◆</span>
+    <span>ACRS™ — Ayurveda Cancer Relief System</span>
+    <span>◆</span>
+    <span>Panchakarma · Liver Care · Kidney Support · Chronic Disease Recovery</span>
+    <span>◆</span>
+    <span>Consultation Enquiry: 8476000015</span>
+    <span>◆</span>
+    <span>Dehradun, Uttarakhand — Noon River, Near Le Méridien Resort</span>
+    <span>◆</span>
+    <span>ACRS™ — Ayurveda Cancer Relief System</span>
+    <span>◆</span>
+    <span>Panchakarma · Liver Care · Kidney Support · Chronic Disease Recovery</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav style="top:33px;">
+  <div class="nav-logo">SUKHAM <span>Village</span></div>
+  <div style="display:flex; gap:24px; align-items:center;">
+    <a href="#programs" style="color:var(--text-dim); text-decoration:none; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Programs</a>
+    <a href="#texts" style="color:var(--text-dim); text-decoration:none; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Shastra</a>
+    <a href="tel:8476000015" class="nav-cta">Book Consultation</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" style="padding-top:160px;">
+  <div class="hero-eyebrow">Ayurveda Medical Wellness Destination · Dehradun</div>
+
+  <h1 class="hero-headline">
+    Jab Dawa<br>
+    Band Ho Jaye,<br>
+    <em>Prakriti Shuru</em><br>
+    Hoti Hai.
+  </h1>
+
+  <p class="hero-sub">
+    Serious chronic diseases ke liye structured Ayurvedic hospital care — 
+    nature-based healing environment mein. Noon River ke kinare, Himalaya ki chhaon mein.
+  </p>
+
+  <div class="hero-shloka fade-up">
+    <div class="shloka-text">स्वस्थस्य स्वास्थ्यरक्षणम् आतुरस्य विकारप्रशमनम्।</div>
+    <div class="shloka-translation">"Healthy person ki health protect karna, aur rogi ka vikar dur karna — yahi Ayurveda ka lakshya hai."</div>
+    <div class="shloka-ref">— Charaka Samhita, Sutra Sthana 30.26</div>
+  </div>
+
+  <div class="hero-ctas">
+    <a href="tel:8476000015" class="btn-primary">Free Consultation Book Karein</a>
+    <a href="#programs" class="btn-secondary">Programs Dekhein →</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">200+</div>
+      <div class="stat-label">Consultations / Day</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">30</div>
+      <div class="stat-label">In-Patient Beds</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">6000</div>
+      <div class="stat-label">Sq. Yards Riverfront</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">5000+</div>
+      <div class="stat-label">Years of Shastra</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PAIN SECTION ===== -->
+<section class="pain-section fade-up">
+  <div class="section-label">The Real Problem</div>
+  <h2 class="section-headline">
+    Aapke paas <em>diagnosis hai,</em><br>
+    lekin recovery plan nahi.
+  </h2>
+  <p style="font-size:15px; color:var(--text-dim); max-width:600px; line-height:1.8;">
+    Modern medicine ne disease identify kar di. Lekin body ki strength, immunity, aur quality of life — 
+    yeh kaise restore hogi? <strong style="color:var(--cream);">Yahan Ayurveda ka structured system kaam aata hai.</strong>
+  </p>
+
+  <div class="pain-grid">
+    <div class="pain-card">
+      <span class="pain-icon">⚡</span>
+      <div class="pain-title">Sirf Medicine Nahi Chalti</div>
+      <p class="pain-desc">Cancer, liver, kidney jaise serious diseases mein sirf dawai se kaam nahi chalta. Body ko deeply restore karna padta hai — andar se.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">🔄</span>
+      <div class="pain-title">Ayurveda Last Option Kyun?</div>
+      <p class="pain-desc">Log Ayurveda tab aate hain jab sab kuch try kar chuke hote hain. Lekin body ki recovery potential tab tak kaafi kam ho chuki hoti hai.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">🏥</span>
+      <div class="pain-title">Clinic vs. Healing Environment</div>
+      <p class="pain-desc">Ek cold clinical room mein heal hona mushkil hai. Healing ke liye nature, peace, aur proper medical supervision ek saath chahiye.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">📋</span>
+      <div class="pain-title">Koi Structured System Nahi</div>
+      <p class="pain-desc">Random Ayurvedic treatments se result nahi aata. Ek proper diagnosis → protocol → therapy → monitoring chain zaroori hai.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DOCTOR SECTION ===== -->
+<section class="doctor-section" id="doctor">
+  <div class="doctor-layout">
+    <div class="doctor-content fade-up">
+      <div class="section-label">Your Guide</div>
+      <h2 class="section-headline" style="font-size: clamp(32px, 4vw, 52px);">
+        Dr. Eijju<br>
+        <em>Ayurvedacharya</em>
+      </h2>
+      <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:24px;">
+        Classical Ayurvedic texts ke deep adhyayan ke saath, Dr. Eijju ne serious chronic disease care 
+        ke liye ek structured medical approach develop ki hai. Unka focus hai — 
+        <strong style="color:var(--cream);">responsible, evidence-informed Ayurvedic care</strong> 
+        jo unrealistic claims se door rahe.
+      </p>
+
+      <div class="quote-block">
+        <p class="quote-text">
+          "Ayurveda sirf herbs nahi hai. Yeh ek complete medical system hai — 
+          diagnosis, detoxification, rebuilding, aur monitoring. 
+          Yeh sab ek saath karna padta hai."
+        </p>
+        <div class="quote-attr">— Dr. Eijju, Sukham Hospital Dehradun</div>
+      </div>
+
+      <ul class="credential-list">
+        <li>Charaka Samhita, Sushruta Samhita aur Ashtanga Hridayam ke classical protocols mein trained</li>
+        <li>ACRS™ — Ayurveda Cancer Relief System ke creator</li>
+        <li>Hospital-grade Panchakarma therapy ka supervised delivery</li>
+        <li>Serious chronic diseases mein 200+ consultations per day capacity</li>
+        <li>Nature-based healing environment — Noon River, Dehradun</li>
+      </ul>
+    </div>
+    <div class="doctor-img-wrap fade-up">
+      <div class="doctor-img-placeholder">
+        <div class="doctor-placeholder-text">
+          <div style="font-size:48px; margin-bottom:16px; opacity:0.3;">◈</div>
+          Dr. Eijju<br>
+          <span style="font-size:13px; color:var(--text-dim);">Ayurvedacharya<br>Sukham Hospital, Dehradun</span>
+        </div>
+        <div class="doctor-badge">Main Doctor</div>
+      </div>
+      <div style="background:var(--black3); border:1px solid var(--border); padding:24px; margin-top:2px;">
+        <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold-dim); margin-bottom:12px;">Location</div>
+        <div style="font-size:14px; color:var(--cream);">Noon River, Near Le Méridien Resort</div>
+        <div style="font-size:13px; color:var(--text-dim); margin-top:4px;">Dehradun, Uttarakhand</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VALUE STACK / OFFER ===== -->
+<section class="offer-section" id="offer">
+  <div class="offer-header fade-up">
+    <div class="offer-badge">The Grand Slam Offer</div>
+    <h2 class="section-headline" style="text-align:center; margin:0 auto; font-size: clamp(36px, 5vw, 60px);">
+      Sirf treatment nahi.<br>
+      <em>Ek complete recovery system.</em>
+    </h2>
+    <p style="font-size:15px; color:var(--text-dim); margin-top:20px; line-height:1.8;">
+      Alex Hormozi kahte hain: "Make the value so obvious that saying no feels stupid." 
+      Yahi hai Sukham Village ka promise.
+    </p>
+  </div>
+
+  <div class="value-stack fade-up">
+    <div class="value-item">
+      <div class="value-num">01</div>
+      <div class="value-tag">Medical Foundation</div>
+      <div class="value-title">Classical Ayurvedic Diagnosis</div>
+      <p class="value-desc">Prakriti assessment, dosha analysis, nadi pariksha, aur modern case history ka combination. Sirf ek guess nahi — ek proper medical evaluation.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">आयुर्वेदयति बोधयति इति आयुर्वेदः।</div>
+        <div class="vs-translation">"Jo aayush ka gyan deta hai, wahi Ayurveda hai."</div>
+        <div class="vs-ref">— Charaka Samhita, Sutra 1.5</div>
+      </div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">02</div>
+      <div class="value-tag">Core Therapy</div>
+      <div class="value-title">Hospital-Grade Panchakarma</div>
+      <p class="value-desc">Spa nahi — clinical Panchakarma. Physician-supervised shodhana therapies jo body ke toxins ko systematically clear karti hain.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">वमनं विरेचनं नस्यं बस्तिः कर्मतथाशिरः। पञ्चकर्माणि मन्यन्ते कफपित्तानिलापहाः॥</div>
+        <div class="vs-translation">"Vaman, Virechan, Nasya, Basti aur Shirokarm — yeh panch karmas kapha, pitta aur vata ka samman karte hain."</div>
+        <div class="vs-ref">— Charaka Samhita, Siddhi Sthana 1.40</div>
+      </div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">03</div>
+      <div class="value-tag">Rebuilding</div>
+      <div class="value-title">Rasayana Rejuvenation Program</div>
+      <p class="value-desc">Shodhana ke baad rasayana therapies se ojas rebuild hota hai. Immunity, energy, aur strength — systematically restore ki jaati hai.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः। प्रभावर्णस्वरौजस्तेजस्तर्पणं रसायनम्॥</div>
+        <div class="vs-translation">"Rasayana se long life, memory, intelligence, arogya, youthfulness, complexion aur ojas milta hai."</div>
+        <div class="vs-ref">— Charaka Samhita, Chikitsa Sthana 1.7</div>
+      </div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">04</div>
+      <div class="value-tag">Environment</div>
+      <div class="value-title">Nature-Based Healing Stay</div>
+      <p class="value-desc">Noon River ke kinare, Himalayan surroundings mein inpatient recovery. Nature khud ek therapy hai — aur yahan woh 24x7 available hai.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">प्रकृतिः परमं पथ्यम् — Nature is the ultimate medicine.</div>
+        <div class="vs-translation">"Jo prakriti ke anusar hai, wahi sabse bada pathya (beneficial) hai."</div>
+        <div class="vs-ref">— Ayurvedic Principle, Ashtanga Hridayam</div>
+      </div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">05</div>
+      <div class="value-tag">Nutrition</div>
+      <div class="value-title">Aushadhi Aahar — Medicinal Diet</div>
+      <p class="value-desc">Har meal ek prescription hai. Prakriti aur disease ke hisaab se customized sattvic diet jo treatment ka part hoti hai.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">आहारः प्रथमो धर्मः — Aahar pehla dharma hai।</div>
+        <div class="vs-translation">"Proper ahara (diet) hi pehla dharma (duty) hai — yahi sab therapies ka aadhar hai."</div>
+        <div class="vs-ref">— Charaka Samhita, Sutra Sthana 27</div>
+      </div>
+    </div>
+    <div class="value-item">
+      <div class="value-num">06</div>
+      <div class="value-tag">Mind-Body</div>
+      <div class="value-title">Prana Mandal — Yoga & Meditation</div>
+      <p class="value-desc">Forest-view meditation pavilion mein supervised yoga, pranayama, aur dhyana — physical healing ke saath mental healing bhi.</p>
+      <div class="value-shloka">
+        <div class="vs-devanagari">शरीरमाद्यं खलु धर्मसाधनम्।</div>
+        <div class="vs-translation">"Yeh shareer hi sabse pehla dharma ka sadhan (instrument) hai — isko healthy rakhna hi pehla dharma hai."</div>
+        <div class="vs-ref">— Kalidasa / Referenced in Ayurvedic context</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAND SLAM OFFER BOX -->
+  <div class="grand-slam fade-up">
+    <div class="gs-label">The Complete Package</div>
+    <h3 class="gs-title">Ek Jagah. Ek System.<br>Complete Recovery.</h3>
+    <p style="font-size:15px; color:var(--text-dim); max-width:600px; margin-bottom:40px; line-height:1.8;">
+      Dusri jagah aapko yeh sab alag-alag mile — ek jagah diagnosis, doosri jagah therapy, 
+      teesri jagah stay. Sukham Village mein sab ek hi jagah, ek hi system ke under.
+    </p>
+    <div class="gs-items">
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Physician Consultation</div>
+          <div class="gs-item-sub">Classical Ayurvedic diagnosis + modern case analysis</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Custom Treatment Protocol</div>
+          <div class="gs-item-sub">Disease-specific, personalized therapy plan</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Panchakarma Therapies</div>
+          <div class="gs-item-sub">Hospital-grade, physician-supervised shodhana</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Daily Monitoring</div>
+          <div class="gs-item-sub">Regular assessment aur protocol adjustment</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Medicinal Diet</div>
+          <div class="gs-item-sub">Prakriti-based aushadhi aahar — 3 meals daily</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Yoga & Meditation</div>
+          <div class="gs-item-sub">Prana Mandal mein guided sessions</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Nature-Based Stay</div>
+          <div class="gs-item-sub">Riverfront rooms, forest views, clean mountain air</div>
+        </div>
+      </div>
+      <div class="gs-item">
+        <span class="gs-check">✦</span>
+        <div>
+          <div class="gs-item-title">Post-Discharge Care Plan</div>
+          <div class="gs-item-sub">Home protocol aur follow-up guidance</div>
+        </div>
+      </div>
+    </div>
+    <a href="tel:8476000015" class="btn-primary" style="font-size:15px; padding:20px 48px;">
+      Consultation Enquiry: 8476000015
+    </a>
+  </div>
+</section>
+
+<!-- ===== PROGRAMS ===== -->
+<section class="programs-section" id="programs">
+  <div class="section-label">Medical Programs</div>
+  <h2 class="section-headline">Serious diseases ke liye<br><em>serious Ayurvedic care.</em></h2>
+
+  <div class="programs-tabs">
+    <button class="tab-btn active" onclick="showTab('acrs')">ACRS™ Cancer Care</button>
+    <button class="tab-btn" onclick="showTab('liver')">Liver Care</button>
+    <button class="tab-btn" onclick="showTab('kidney')">Kidney Support</button>
+    <button class="tab-btn" onclick="showTab('chronic')">Chronic Disease</button>
+  </div>
+
+  <div id="acrs" class="program-content active">
+    <div>
+      <div class="acrs-badge">ACRS™ Program</div>
+      <h3 class="prog-title">Ayurveda Cancer<br>Relief System</h3>
+      <div class="prog-subtitle">Structured Supportive Care — Not a Cure Claim</div>
+      <p class="prog-desc">
+        Cancer patients mein Ayurveda ka role hai — lekin woh role clearly samajhna zaroori hai. 
+        ACRS™ ek structured supportive care system hai jo patients ki strength, immunity, 
+        aur quality of life improve karne par focus karta hai — chemo/radiation ke alongside ya after.
+      </p>
+      <ul class="prog-features">
+        <li>Structured care planning — individual patient ke hisaab se</li>
+        <li>Panchakarma-based supportive therapies — toxin clearance, strength building</li>
+        <li>Rasayana protocols — ojas aur immunity rebuild karna</li>
+        <li>Hospital monitoring — daily physician supervision</li>
+        <li>Quality of life improvement — physical aur mental dono</li>
+        <li>Family counseling — realistic expectations ke saath</li>
+      </ul>
+    </div>
+    <div>
+      <div class="prog-shloka-box">
+        <div class="shloka-ref" style="margin-bottom:16px;">Charaka Samhita — Chikitsa Sthana</div>
+        <div class="shloka-text" style="font-family:'Noto Serif Devanagari',serif; font-size:15px; color:var(--gold2); line-height:2; margin-bottom:16px;">
+          ओजः क्षीणे भवन्त्येतेलक्षणानि नरस्य हि।<br>
+          भयं च दौर्बल्यं च चिन्ता च प्रजागरः॥
+        </div>
+        <p class="shloka-translation" style="font-size:13px; color:var(--text-dim); font-style:italic; line-height:1.7; margin-bottom:12px;">
+          "Jab ojas kam hota hai, toh fear, weakness, worry aur sleeplessness hoti hai."
+        </p>
+        <div class="shloka-ref">— Charaka Samhita, Sutra Sthana 17.73</div>
+        <div style="margin-top:24px; padding-top:24px; border-top:1px solid var(--border);">
+          <div style="font-size:13px; color:var(--text); line-height:1.8;">
+            ACRS™ mein hum specifically ojas rebuild karne par focus karte hain — 
+            kyunki cancer treatment mein ojas hi sabse zyada affected hota hai. 
+            Yeh ek honest, patient-centered approach hai.
+          </div>
+        </div>
+      </div>
+      <div style="background:rgba(139,32,32,0.1); border:1px solid rgba(139,32,32,0.2); padding:20px; margin-top:2px;">
+        <div style="font-size:12px; color:#e87070; letter-spacing:1px; text-transform:uppercase; margin-bottom:8px;">⚠ Important Notice</div>
+        <div style="font-size:13px; color:var(--text-dim); line-height:1.6;">
+          ACRS™ ek supportive care program hai. Yeh cancer ka cure claim nahi karta. 
+          Modern medical treatment ke parallel ya baad mein supportive care ke liye design kiya gaya hai.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="liver" class="program-content">
+    <div>
+      <h3 class="prog-title">Liver Care<br>Program</h3>
+      <div class="prog-subtitle">Yakrit Shodhana & Rasayana</div>
+      <p class="prog-desc">
+        Liver Ayurveda mein "Yakrit" hai — pitta ka primary seat. Fatty liver, 
+        inflammation, metabolic imbalance — inke liye classical shodhana aur 
+        rasayana protocols mein established methods hain.
+      </p>
+      <ul class="prog-features">
+        <li>Yakrit shodhana — Liver-specific Panchakarma detox</li>
+        <li>Pitta-pacifying diet aur lifestyle correction</li>
+        <li>Arogyavardhini-based classical formulations</li>
+        <li>Metabolic correction protocols</li>
+        <li>Regular monitoring with physician oversight</li>
+      </ul>
+    </div>
+    <div>
+      <div class="prog-shloka-box">
+        <div class="shloka-ref" style="margin-bottom:16px;">Ashtanga Hridayam — Sharira Sthana</div>
+        <div class="shloka-text" style="font-family:'Noto Serif Devanagari',serif; font-size:15px; color:var(--gold2); line-height:2; margin-bottom:16px;">
+          पित्तस्य च रसानाहृत्य यकृत्प्लीहनि रक्तकृत्।<br>
+          तथा ददाति रक्तानि सहायं जीवनाय च॥
+        </div>
+        <p class="shloka-translation" style="font-size:13px; color:var(--text-dim); font-style:italic; line-height:1.7; margin-bottom:12px;">
+          "Yakrit (liver) aur pleeha (spleen) rasa ko transform karke rakta (blood) banate hain — yeh jeevana ke liye essential hain."
+        </p>
+        <div class="shloka-ref">— Ashtanga Hridayam, Sharira Sthana 3.14</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="kidney" class="program-content">
+    <div>
+      <h3 class="prog-title">Kidney Support<br>Program</h3>
+      <div class="prog-subtitle">Mutra Vaha Srotas Therapy</div>
+      <p class="prog-desc">
+        Kidneys ka Ayurvedic correlation "Mutra Vaha Srotas" se hai. Chronic kidney weakness, 
+        metabolic imbalance, aur dialysis-related weakness ke liye specialized supportive 
+        Ayurvedic protocols available hain.
+      </p>
+      <ul class="prog-features">
+        <li>Mutra vaha srotas shodhana — gentle, safe protocols</li>
+        <li>Vasti therapy — Basti (enema) therapies for kidney support</li>
+        <li>Low-protein Ayurvedic diet planning</li>
+        <li>Metabolic correction aur fluid balance support</li>
+        <li>Weakness recovery — dialysis patients ke liye special care</li>
+      </ul>
+    </div>
+    <div>
+      <div class="prog-shloka-box">
+        <div class="shloka-ref" style="margin-bottom:16px;">Charaka Samhita — Vimana Sthana</div>
+        <div class="shloka-text" style="font-family:'Noto Serif Devanagari',serif; font-size:15px; color:var(--gold2); line-height:2; margin-bottom:16px;">
+          मूत्रवहानां स्रोतसां मूत्राशयो मूलं वस्तिः।</div>
+        <p class="shloka-translation" style="font-size:13px; color:var(--text-dim); font-style:italic; line-height:1.7; margin-bottom:12px;">
+          "Mutra vaha srotas ka mool (root) mutrashaya (urinary bladder) aur vasti (pelvis region) mein hai."
+        </p>
+        <div class="shloka-ref">— Charaka Samhita, Vimana Sthana 5.8</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="chronic" class="program-content">
+    <div>
+      <h3 class="prog-title">Chronic Disease<br>Recovery</h3>
+      <div class="prog-subtitle">Vyadhi Kshamatva — Immunity & Recovery</div>
+      <p class="prog-desc">
+        Autoimmune conditions, severe arthritis, metabolic disorders, 
+        aur long-term weakness ke liye comprehensive Ayurvedic recovery programs. 
+        Yeh patients jo saalon se struggle kar rahe hain — unke liye.
+      </p>
+      <ul class="prog-features">
+        <li>Autoimmune conditions — Panchakarma + rasayana combination</li>
+        <li>Severe arthritis — Amavata protocols from classical texts</li>
+        <li>Metabolic disorders — Medas shodhana, agni restoration</li>
+        <li>Long-term weakness — Complete vyadhi kshamatva rebuilding</li>
+        <li>Minimum 14-day structured recovery stay recommended</li>
+      </ul>
+    </div>
+    <div>
+      <div class="prog-shloka-box">
+        <div class="shloka-ref" style="margin-bottom:16px;">Charaka Samhita — Sutra Sthana</div>
+        <div class="shloka-text" style="font-family:'Noto Serif Devanagari',serif; font-size:15px; color:var(--gold2); line-height:2; margin-bottom:16px;">
+          समदोषः समाग्निश्च समधातुमलक्रियः।<br>
+          प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते॥
+        </div>
+        <p class="shloka-translation" style="font-size:13px; color:var(--text-dim); font-style:italic; line-height:1.7; margin-bottom:12px;">
+          "Jis insaan ke dosha, agni, dhatu aur mala sab balanced hon, aur jiski atma, indriyan aur man prasanna hon — wahi swaasth (healthy) hai."
+        </p>
+        <div class="shloka-ref">— Sushruta Samhita, Sutra Sthana 15.41</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ENVIRONMENT ===== -->
+<section class="env-section fade-up">
+  <div class="section-label">The Healing Ground</div>
+  <h2 class="section-headline">Prakriti khud<br><em>ek therapy hai.</em></h2>
+  <p style="font-size:15px; color:var(--text-dim); max-width:560px; line-height:1.8;">
+    Sukham Village sirf ek hospital nahi hai. Yeh ek riverfront sanctuary hai 
+    jahan nature, medical care, aur ancient wisdom ek saath milte hain.
+  </p>
+  <div class="env-grid">
+    <div class="env-card">
+      <div class="env-icon">🏔️</div>
+      <div class="env-name">Himalayan Surroundings</div>
+      <p class="env-sub">Clean mountain air, forest views, aur natural silence — yeh khud immune system ko calm karte hain. Modern science bhi yeh confirm karti hai.</p>
+    </div>
+    <div class="env-card">
+      <div class="env-icon">🌊</div>
+      <div class="env-name">Noon River Kinara</div>
+      <p class="env-sub">6000 sq. yard riverfront land par. Paani ki awaaz, fresh breeze, aur natural rhythm — yeh recovery ko significantly accelerate karte hain.</p>
+    </div>
+    <div class="env-card">
+      <div class="env-icon">🛕</div>
+      <div class="env-name">Vaidya Sadan</div>
+      <p class="env-sub">Classically designed consultation room — ancient spirit ke saath. Paas hi Le Méridien Resort ka luxury hospitality infrastructure.</p>
+    </div>
+    <div class="env-card">
+      <div class="env-icon">🌿</div>
+      <div class="env-name">Aushadhi Vatika</div>
+      <p class="env-sub">On-site medicinal herb garden. Ashwagandha, Tulsi, Brahmi aur 50+ classical herbs — fresh aur pure.</p>
+    </div>
+    <div class="env-card">
+      <div class="env-icon">🔥</div>
+      <div class="env-name">Sweda Griha</div>
+      <p class="env-sub">Traditional steam therapy chambers. Classical design, brass vessels, herb-infused steam — exactly as described in Charaka Samhita.</p>
+    </div>
+    <div class="env-card">
+      <div class="env-icon">🪷</div>
+      <div class="env-name">Prana Mandal</div>
+      <p class="env-sub">Open-air yoga aur meditation pavilion. Forest ke beech, Buddha pratima ke saamne — daily guided sessions for all inpatients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ANCIENT TEXTS ===== -->
+<section class="texts-section" id="texts">
+  <div class="texts-header fade-up">
+    <div class="section-label">Shastra Pramaan</div>
+    <h2 class="section-headline" style="text-align:center; margin:0 auto; font-size: clamp(32px, 4vw, 50px);">
+      5000 saal purani<br><em>medical science.</em>
+    </h2>
+    <p style="font-size:14px; color:var(--text-dim); margin-top:16px; line-height:1.8;">
+      Yeh koi belief system nahi hai. Yeh documented, referenced, aur tested medical knowledge hai 
+      jo classical texts mein clearly likha hua hai.
+    </p>
+  </div>
+  <div class="shloka-carousel fade-up">
+    <div class="shloka-card">
+      <div class="sc-source">Charaka Samhita · Sutra Sthana 1.46</div>
+      <div class="sc-devanagari">त्रयो रोगाः प्रवर्तन्ते नैनांस्तस्माद् विलङ्घयेत्।<br>वातपित्तकफाः सर्वे सर्वेऽपि च परस्परम्॥</div>
+      <p class="sc-meaning">"Vata, Pitta aur Kapha — teeno dosha milke kaam karte hain. Inka balance hi aarogya hai."</p>
+      <p class="sc-application">Sukham mein: Diagnosis mein dosha assessment sabse pehle hoti hai — sirf disease nahi, patient ka balance dekhte hain.</p>
+    </div>
+    <div class="shloka-card">
+      <div class="sc-source">Ashtanga Hridayam · Sutra Sthana 1.1</div>
+      <div class="sc-devanagari">आयुः कामयमानेन धर्मार्थसुखसाधनम्।<br>आयुर्वेदोपदेशेषु विधेयः परमादरः॥</div>
+      <p class="sc-meaning">"Jo long aur healthy life chahte hain — jo dharma, arth aur sukh chahte hain — unhe Ayurveda ke updesh mein parama adar dena chahiye."</p>
+      <p class="sc-application">Sukham mein: Hum life quality improve karne par focus karte hain — sirf symptoms remove karna nahi.</p>
+    </div>
+    <div class="shloka-card">
+      <div class="sc-source">Charaka Samhita · Chikitsa 1.4.30</div>
+      <div class="sc-devanagari">शोधनं शमनं चैव द्विविधं चिकित्सितम्।<br>शोधनं बहिर्मलानां हरणं शमनं स्मृतम्॥</div>
+      <p class="sc-meaning">"Treatment do prakar ka hai — Shodhana (purification) aur Shamana (pacification). Shodhana bahar ke toxins nikalti hai."</p>
+      <p class="sc-application">Sukham mein: Panchakarma shodhana se start hota hai — pehle body purify, phir rebuild. Yeh classic sequence hai.</p>
+    </div>
+    <div class="shloka-card">
+      <div class="sc-source">Bhavaprakasha · Purva Khanda 5.14</div>
+      <div class="sc-devanagari">मनसश्चेन्द्रियाणां च ह्येकाग्र्यं परमं सुखम्।<br>ध्यानयोगं तथा कुर्यात् आरोग्यार्थं सदा बुधः॥</div>
+      <p class="sc-meaning">"Man aur indriyon ki ekagrata (focus) hi parama sukha hai — wise person health ke liye dhyana yoga zaroor kare."</p>
+      <p class="sc-application">Sukham mein: Prana Mandal mein daily meditation aur yoga — medical program ka integral part hai.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process-section fade-up">
+  <div class="section-label">The Process</div>
+  <h2 class="section-headline">Kya hoga jab<br><em>aap aayenge?</em></h2>
+  <div class="process-steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-tag">Day 1</div>
+      <div class="step-icon">📞</div>
+      <div class="step-title">Consultation Call</div>
+      <p class="step-desc">Phone par basic case discussion. Dr. Eijju ki team se baat karein. Realistic expectations samjhein. Free consultation.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-tag">Day 1-2</div>
+      <div class="step-icon">🔍</div>
+      <div class="step-title">Full Diagnosis</div>
+      <p class="step-desc">Nadi pariksha, prakriti assessment, case history, aur Panchakarma suitability evaluation. Complete Ayurvedic diagnosis.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-tag">Day 3+</div>
+      <div class="step-icon">⚕️</div>
+      <div class="step-title">Personalized Protocol</div>
+      <p class="step-desc">Custom treatment plan — therapies, diet, herbs, yoga schedule. Sab aapke case ke hisaab se. Koi generic protocol nahi.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-tag">Ongoing</div>
+      <div class="step-icon">📈</div>
+      <div class="step-title">Recovery Journey</div>
+      <p class="step-desc">Daily therapies, physician monitoring, diet, meditation. Regular progress review aur protocol adjustment. Post-discharge care plan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OBJECTION + FAQ ===== -->
+<section class="objection-section" id="faq">
+  <div class="objection-layout">
+    <div class="fade-up">
+      <div class="section-label">Common Questions</div>
+      <h2 class="section-headline" style="font-size: clamp(28px, 3.5vw, 44px);">
+        Jo sawaal<br>aapke mann mein hain.
+      </h2>
+
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Kya Ayurveda se cancer theek ho sakta hai?</div>
+        <div class="faq-a">Hum honestly kehte hain — Ayurveda cancer ka cure nahi hai. ACRS™ ek supportive care system hai jo body ki strength, immunity aur quality of life improve karne mein help karta hai. Yeh modern treatment ke saath ya baad mein kaam karta hai. Realistic expectations ke saath aayein.</div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Minimum stay kitna hona chahiye?</div>
+        <div class="faq-a">Proper Panchakarma ke liye minimum 14 din recommend karte hain. Serious chronic diseases ke liye 21-28 din zyada effective hote hain. Short visits bhi possible hain outpatient basis par — but inpatient stay mein results significantly better hote hain.</div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Kya yeh hospital safe hai? Koi side effects?</div>
+        <div class="faq-a">Sukham ek registered Ayurvedic hospital hai jahan qualified physicians ki supervision mein sab kuch hota hai. Classical Panchakarma properly supervised hone par generally very safe hota hai. Har patient ki individual suitability pehle assess ki jaati hai. Koi bhi therapy blindly start nahi hoti.</div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Delhi NCR se kaise aayein? Dehradun door hai?</div>
+        <div class="faq-a">Delhi se Dehradun approximately 300km hai — 5-6 hours by road, ya Shatabdi Express se 4.5 hours. Dehradun airport se Sukham 30-40 minutes. Hum travel coordination mein help karte hain — bas call karein.</div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Kya ongoing modern medical treatment ke saath kaam karta hai?</div>
+        <div class="faq-a">Haan — actually ACRS™ specifically isi liye design kiya gaya hai. Chemo/radiation ke alongside ya baad mein. Dr. Eijju modern reports ko consider karke Ayurvedic protocol plan karte hain. Dono systems simultaneously kaam kar sakti hain — carefully coordinated approach ke saath.</div>
+      </div>
+    </div>
+
+    <div class="fade-up">
+      <div class="guarantee-box">
+        <div class="guarantee-icon">🤝</div>
+        <div class="guarantee-title">Honest Consultation Guarantee</div>
+        <p class="guarantee-text">
+          Hum koi miracle claim nahi karte. Pehli consultation mein Dr. Eijju aapko clearly batayenge — 
+          aapke specific case mein Ayurveda kya kar sakti hai, aur kya nahi. 
+          Agar aapke liye yeh program suitable nahi hai, hum seedha woh bhi kahenge.
+        </p>
+        <div style="margin-top:24px; padding-top:24px; border-top:1px solid var(--border);">
+          <div class="shloka-text" style="font-family:'Noto Serif Devanagari',serif; font-size:13px; color:var(--gold2); line-height:1.8; margin-bottom:8px;">
+            हितहेतुः परं मित्रम् — सच्चा mitra woh hai jo hita (benefit) ko hi pehle rakhta hai।
+          </div>
+          <div style="font-size:11px; color:var(--gold-dim); letter-spacing:1px;">— Charaka Samhita</div>
+        </div>
+      </div>
+
+      <div style="background:var(--black3); border:1px solid var(--border); padding:32px; margin-top:2px;">
+        <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold-dim); margin-bottom:16px;">Contact Information</div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:28px; color:var(--gold); margin-bottom:8px;">8476000015</div>
+        <div style="font-size:13px; color:var(--text-dim); margin-bottom:16px;">Consultation Enquiry Line</div>
+        <div style="font-size:13px; color:var(--text); line-height:1.7;">
+          📍 Noon River, Near Le Méridien Resort<br>
+          Dehradun, Uttarakhand<br><br>
+          📱 Instagram: @sukhamhospital.official<br>
+          🕐 Mon–Sat: 9 AM – 6 PM
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="cta-section">
+  <div class="cta-eyebrow">The Decision Point</div>
+  <h2 class="cta-headline">
+    Sahi waqt<br>
+    <em>abhi hai.</em>
+  </h2>
+  <p class="cta-sub">
+    Har din delay ka matlab hai — body ki recovery potential thodi aur kam. 
+    Ek simple call se shuru karein.
+  </p>
+
+  <div>
+    <a href="tel:8476000015" class="btn-primary" style="font-size:16px; padding:22px 56px; display:inline-block;">
+      📞 Abhi Call Karein
+    </a>
+  </div>
+
+  <a href="tel:8476000015" class="cta-phone">8476000015</a>
+  <div class="cta-note">Free Consultation · No Commitment · Honest Assessment</div>
+
+  <div style="margin-top:48px;">
+    <div class="hero-shloka" style="display:inline-block; text-align:left; max-width:500px;">
+      <div class="shloka-text">उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।</div>
+      <div class="shloka-translation">"Utho, jaago, aur apna path pehchano — jab tak lakshya na mile, ruko mat."</div>
+      <div class="shloka-ref">— Katha Upanishad 1.3.14</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Sukham Village</div>
+      <p class="footer-brand-sub">
+        Ayurveda Medical Wellness Destination — Dehradun, Uttarakhand.<br>
+        Noon River ke kinare. Himalayan surroundings mein. Classical Ayurveda + Nature-Based Healing.
+      </p>
+      <div style="margin-top:20px; font-size:13px; color:var(--text-dim);">
+        📱 @sukhamhospital.official
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Programs</div>
+      <ul class="footer-links">
+        <li><a href="#programs">ACRS™ Cancer Care</a></li>
+        <li><a href="#programs">Liver Care Program</a></li>
+        <li><a href="#programs">Kidney Support</a></li>
+        <li><a href="#programs">Chronic Disease Recovery</a></li>
+        <li><a href="#programs">Panchakarma Therapy</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Facilities</div>
+      <ul class="footer-links">
+        <li><a href="#">Vaidya Sadan</a></li>
+        <li><a href="#">Sweda Griha</a></li>
+        <li><a href="#">Prana Mandal</a></li>
+        <li><a href="#">Aushadhi Vatika</a></li>
+        <li><a href="#">Inpatient Rooms</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:8476000015">📞 8476000015</a></li>
+        <li><a href="#">Dehradun, Uttarakhand</a></li>
+        <li><a href="#">Mon–Sat: 9AM–6PM</a></li>
+        <li><a href="https://www.instagram.com/sukhamhospital.official" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-disclaimer">
+    ⚕ Medical Disclaimer: Sukham Village ek Ayurvedic medical institution hai. Yahan di gayi information educational purpose ke liye hai. Hum kisi bhi disease ka cure claim nahi karte. Serious medical conditions ke liye qualified physician se consultation zaroor karein. ACRS™ ek supportive care program hai, not a substitute for conventional cancer treatment. Please consult your primary treating physician before making any changes to your treatment plan.
+  </div>
+  <div class="footer-bottom">
+    <div>© 2025 Sukham Village, Dehradun. All rights reserved.</div>
+    <div>Built on Classical Ayurveda · Charaka · Sushruta · Ashtanga Hridayam · Bhavaprakasha</div>
+  </div>
+</footer>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <span>Free Consultation:</span>
+  <a href="tel:8476000015">
+    <span class="sticky-phone-num">8476000015</span>
+  </a>
+  <a href="tel:8476000015" class="btn-primary" style="padding:8px 20px; font-size:12px;">Call Now</a>
+</div>
+
+<script>
+  // SCROLL ANIMATIONS
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // TABS
+  function showTab(id) {
+    document.querySelectorAll('.program-content').forEach(c => c.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // FAQ
+  function toggleFaq(el) {
+    el.classList.toggle('open');
+  }
+
+  // NAV scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 100) {
+      nav.style.borderBottomColor = 'rgba(201,168,76,0.3)';
+    } else {
+      nav.style.borderBottomColor = 'rgba(201,168,76,0.2)';
+    }
+  });
+
+  // Body bottom padding for sticky bar
+  document.body.style.paddingBottom = '56px';
+</script>
+</body>
+</html>
